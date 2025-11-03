@@ -1,142 +1,190 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Akshata's - Portfolio</title>
-    <link rel="stylesheet" href="styles.css?v=2">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-</head>
+    <title>Akshata Kamble | Software Engineering Student</title>
+    <meta name="description" content="Portfolio of Akshata Kamble, a Computer Science and Business Systems student with expertise in Java, Web Development, and Problem Solving">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <body>
     <!-- Navigation -->
+    <header class="header">
+        <div class="container">
     <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <a href="#home">
-                    <i class="fas fa-code"></i>
-                    <!-- <span>Akshata's Portfolio</span> -->
+                <a href="#home" class="logo">
+                    <i class="fas fa-seedling"></i>
                 </a>
+                
+                <div class="nav-links">
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#projects" class="nav-link">Projects</a>
+                    <a href="#experience" class="nav-link">Experience</a>
+                    <a href="#contact" class="nav-link">Contact</a>
             </div>
-            <ul class="nav-menu">
-                <li class="nav-item">
-                    <a href="#home" class="nav-link">
-                        <i class="fas fa-home"></i>
-                        <span>Home</span>
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a href="#about" class="nav-link">
-                        <i class="fas fa-user"></i>
-                        <span>Education</span>
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a href="#skills" class="nav-link">
-                        <i class="fas fa-cogs"></i>
-                        <span>Skills</span>
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a href="#projects" class="nav-link">
-                        <i class="fas fa-folder"></i>
-                        <span>Projects</span>
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a href="#certifications" class="nav-link">
-                        <i class="fas fa-certificate"></i>
-                        <span>Certification</span>
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a href="#experience" class="nav-link">
-                        <i class="fas fa-briefcase"></i>
-                        <span>Experience</span>
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a href="#contact" class="nav-link">
-                        <i class="fas fa-envelope"></i>
-                        <span>Contact</span>
-                    </a>
-                </li>
-            </ul>
+                
             <div class="nav-actions">
-                <button class="theme-toggle" id="theme-toggle">
-                    <i class="fas fa-moon"></i>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light mode">
+                    <i class="fas fa-moon moon-icon"></i>
+                    <i class="fas fa-sun sun-icon"></i>
                 </button>
-                <div class="hamburger">
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                    <span class="bar"></span>
+                <button class="hamburger" aria-label="Menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
                 </div>
-            </div>
+            </nav>
         </div>
-    </nav>
+    </header>
 
     <!-- Hero Section -->
     <section id="home" class="hero">
-        <div class="hero-container">
+        <div class="container">
+            <div class="hero-grid">
             <div class="hero-content">
-                <h1 class="hero-title">
-                    Hi, I'm <span class="highlight">Akshata Kamble</span>
-                </h1>
-                <h2 class="hero-subtitle">Software Engineering Student
-                </h2>
-                <p class="hero-description"> I am a B.Tech Computer Science and Business System student. I enjoy solving complex problems and building impactful solutions. My skills include Data Structures and Algorithms (Java), Web Development (HTML, CSS, MySQL), and I’m always eager to learn more. Beyond tech, I’m a tea lover who finds peace in music and stays driven by curiosity and continuous learning.</p>
-                <p class="hero-description">Curious | Innovative | Determined</p>
-                <div class="hero-buttons">
-                    <a href="AKSHATA RESUME.pdf" class="btn custom-btn" target="_blank" rel="noopener">View Resume</a>
-                </div>
+                    <h1 class="hero-title">Akshata Kamble</h1>
+                    <h2 class="hero-subtitle">Software Engineering Student</h2>
+                    <p class="hero-description">I am a B.Tech Computer Science and Business System student. I enjoy solving complex problems and building impactful solutions. My skills include Data Structures and Algorithms (Java), Web Development (HTML, CSS, MySQL), and I'm always eager to learn more.</p>
+                    <p class="hero-tagline">Transforming ideas into reality through code and creativity</p>
+                    <div class="hero-cta">
+        <a href="akshata resume updated.pdf"
+   class="resume-button"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="View Resume (opens in new tab)">
+   <span>View Resume</span>
+   <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+</a>
+
+
+
+
+
+                        <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    </div>
             </div>
             <div class="hero-image">
-                <div class="profile-card">
-                    <div class="profile-image">
-                        <img src="img.jpg" alt="Profile Image" class="profile-img" width="800" height="800" loading="eager" fetchpriority="high">
-                        <div class="profile-overlay">
-                            <i class="fas fa-user"></i>
-                        </div>
+                    <div class="image-container">
+                        <img src="img.jpg" alt="Akshata Kamble" class="profile-image">
                     </div>
-                    <!-- <div class="profile-badge">
-                        <i class="fas fa-star"></i>
-                        <span>Available for Work</span>
-                    </div> -->
                 </div>
             </div>
-        </div>
-        <div class="scroll-indicator">
-            <div class="scroll-arrow"></div>
+            <!-- <div class="scroll-indicator">
+                <a href="#about" class="scroll-down" aria-label="Scroll down">
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+        </div> -->
         </div>
     </section>
 
-    
-
-    <!-- Education Section -->
-    <section id="about" class="about">
+    <!-- Who I Am Section -->
+    <!-- <section class="whoami-section">
         <div class="container">
-            <h2 class="section-title">Education</h2>
-            <div class="education-grid">
-               
-                <div class="education-card">
-                    <h3>Class X (SSC)</h3>
-                    <p class="education-meta">Year of Completion: 2021</p>
-                    <p class="education-details">School Name: Baburaoji Gholap Vidyalaya, Sangvi, Pune</p>
-                    <p class="education-details">percentage : 86.00%</p>
+            <div class="whoami-content">
+                <p>I'm Akshata Kamble from Pune — a passionate Computer Engineer who believes in living dreams rather than just seeing them.</p>
+                <p>I'm driven by curiosity, creativity, and the desire to make technology meaningful.</p>
+                <p>I love exploring new ideas, writing clean code, and continuously learning to grow into a skilled and impactful engineer.</p>
+            </div>
+        </div>
+    </section> -->
 
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header">
+            <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Get to know me better</p>
+            </div>
+            
+            <div class="about-grid">
+            <div class="about-content">
+                    <h3>Who am I?</h3>
+                    <p>I'm a passionate Computer Science student with a strong foundation in software development and problem-solving. I love turning ideas into reality through code and am always eager to learn new technologies and methodologies.</p>
+                    
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <h4>Name:</h4>
+                            <p>Akshata Kamble</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4>Email:</h4>
+                            <p>akshatakamble102004@gmail.com</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4>From:</h4>
+                            <p>Pune, India</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4>Availability:</h4>
+                            <p>Open to Opportunities</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://github.com/Akshata-kamble" target="_blank" rel="noopener" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/akshata-kamble-625473340/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                       
+                    </div>
                 </div>
-                <div class="education-card">
-                    <h3>Diploma in Computer Science</h3>
-                    <p class="education-meta">Year of Completion: 2024</p>
-                    <p class="education-details"> College Name: Marathwada Mitra Mandal's Polytechnic, Thergao, Pune</p>
-                    <p class="education-details">percentage : 81.26%</p>
-
+                
+                <div class="education">
+                    <h3>Education</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <span class="timeline-date">2024 - 2027</span>
+                                <h4>B.Tech in Computer Science and Business Systems</h4>
+                                <p>JSPM Rajarshi Shahu College Of Engineering, Tathawade, Pune</p>
+                                <span class="badge">Pursuing</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <span class="timeline-date">2021 - 2024</span>
+                                <h4>Diploma in Computer Engineering</h4>
+                                <p>Marathwada Mitra Mandal's Polytechnic, Thergaon, Pune</p>
+                                <span class="badge">81.26%</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <span class="timeline-date">2021</span>
+                                <h4>SSC (10th Standard)</h4>
+                                <p>Baburaoji Gholap Vidyalaya, Sangvi, Pune</p>
+                                <span class="badge">86.00%</span>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <div class="education-card">
-                    <h3>B.Tech in Computer Science and Business Systems</h3>
-                    <p class="education-meta">2024 – 2027 • Ongoing</p>
-                    <p class="education-details">College Name: JSPM Rajarshi Shahu College Of Engineering , Tathawade, Pune</p>
-
+            </div>
+            
+            <div class="goals">
+                <div class="goals-grid">
+                    <div class="goals-card">
+                        <h3>Short-Term Goals</h3>
+                        <ul>
+                            <li>Improve Data Structures & Algorithms using Java</li>
+                            <li>Build and deploy 3 full-stack projects</li>
+                            <li>Contribute to open-source projects</li>
+                        </ul>
+                    </div>
+                    <div class="goals-card">
+                        <h3>Long-Term Goals</h3>
+                        <ul>
+                            <li>Become a skilled software engineer</li>
+                            <li>Contribute to impactful solutions</li>
+                            <li>Explore AI and Cloud technologies</li>
+                        </ul>
+                    </div>
                 </div>
             </div>
         </div>
@@ -145,39 +193,101 @@
     <!-- Certifications Section -->
     <section id="certifications" class="certifications">
         <div class="container">
-            <h2 class="section-title">Certifications</h2>
-            <div class="cert-carousel">
-                <button class="cert-nav cert-prev" aria-label="Previous">&#10094;</button>
-                <div class="cert-track" id="cert-track">
-                    <a class="cert-card" href="google.pdf" target="_blank" rel="noopener">
-                        <div class="cert-thumb">
-                            <i class="fas fa-award"></i>
-                        </div>
-                        <p class="cert-title">Google Cloud Computing Foundations</p>
-                    </a>
-                    <a class="cert-card" href="project.pdf" target="_blank" rel="noopener">
-                        <div class="cert-thumb">
-                            <i class="fas fa-award"></i>
-                        </div>
-                        <p class="cert-title">Project Competition</p>
-                    </a>
-                    <a class="cert-card" href="java.pdf" target="_blank" rel="noopener">
-                        <div class="cert-thumb">
-                            <i class="fas fa-award"></i>
-                        </div>
-                        <p class="cert-title">Java</p>
-                    </a>
-                    <a class="cert-card" href="dbms.pdf" target="_blank" rel="noopener">
-                        <div class="cert-thumb">
-                            <i class="fas fa-award"></i>
-                        </div>
-                        <p class="cert-title">Database Managment System</p>
-                    </a>
-                </div>
-                <button class="cert-nav cert-next" aria-label="Next">&#10095;</button>
+            <div class="section-header">
+                <h2 class="section-title">Certifications</h2>
+                <p class="section-subtitle">My professional certifications</p>
             </div>
+
+            <div class="cert-grid">
+                <div class="cert-item">
+                    <div class="cert-content">
+                        <div class="cert-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h3 class="cert-name">Google Cloud Computing Foundations</h3>
+                        <p class="cert-issuer">Issued by Google Cloud</p>
+                        <div class="cert-meta">
+                            <span class="cert-date"><i class="far fa-calendar-alt"></i> Jun 2025</span>
+                            <a href="google.pdf" target="_blank" class="cert-action" download>
+                                <i class="fas fa-eye"></i> View Certificate
+                            </a>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <div class="cert-item">
+                    <div class="cert-content">
+                        <div class="cert-icon">
+                            <i class="fab fa-java"></i>
+                        </div>
+                        <h3 class="cert-name">Java Programming</h3>
+                        <p class="cert-issuer">Issued by HAckerRank</p>
+                        <div class="cert-meta">
+                            <span class="cert-date"><i class="far fa-calendar-alt"></i> Dec 2022</span>
+                            <a href="java.pdf" target="_blank" class="cert-action" download>
+                                <i class="fas fa-eye"></i> View Certificate
+                            </a>
+                        </div>
+                    </div>
+                   
+                </div>
+
+                <div class="cert-item">
+                    <div class="cert-content">
+                        <div class="cert-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3 class="cert-name">Database Management</h3>
+                        <p class="cert-issuer">Issued by Great learning Academy</p>
+                        <div class="cert-meta">
+                            <span class="cert-date"><i class="far fa-calendar-alt"></i> Feb 2023</span>
+                            <a href="dbms.pdf" target="_blank" class="cert-action" download>
+                                <i class="fas fa-eye"></i> View Certificate
+                            </a>
+                        </div>
+                    </div>
+                   
+                </div>
+
+                <div class="cert-item">
+                    <div class="cert-content">
+                        <div class="cert-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3 class="cert-name">Introduction to AI</h3>
+                        <p class="cert-issuer">Issued by Microsoft</p>
+                        <div class="cert-meta">
+                            <span class="cert-date"><i class="far fa-calendar-alt"></i> Aug 2025</span>
+                            <a href=ai.pdf" target="_blank" class="cert-action" download>
+                                <i class="fas fa-eye"></i> View Certificate
+                            </a>
+                        </div>
+                    </div>
+                   
+                </div>
+
+                <div class="cert-item">
+                    <div class="cert-content">
+                        <div class="cert-icon">
+                            <i class="fab fa-python"></i>
+                        </div>
+                        <h3 class="cert-name">Python</h3>
+                        <p class="cert-issuer">Issued by Great Learning Academy</p>
+                        <div class="cert-meta">
+                            <span class="cert-date"><i class="far fa-calendar-alt"></i> Feb 2024</span>
+                            <a href="python.jpg" target="_blank" class="cert-action" download>
+                                <i class="fas fa-eye"></i> View Certificate
+                            </a>
+                        </div>
+                    </div>
+                    
+                </div>
+                </div>
+                
         </div>
     </section>
+
 
     <!-- Skills Section -->
     <section id="skills" class="skills">
@@ -251,84 +361,127 @@
     </section>
 
     <!-- Projects Section -->
-    <section id="projects" class="projects">
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
         <div class="container">
-            <h2 class="section-title">Featured Projects</h2>
+            <div class="section-header">
+                <h2 class="section-title">My Projects</h2>
+                <p class="section-subtitle">Some of my recent work</p>
+            </div>
+            
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Apps</button>
+                <button class="filter-btn" data-filter="desktop">Desktop Apps</button>
+            </div>
+            
             <div class="projects-grid">
-                <div class="project-card">
+                <!-- Project 1 -->
+                <div class="project-card" data-category="web">
                     <div class="project-image">
-                        <div class="project-placeholder">
-                            <i class="fas fa-laptop-code"></i>
+                        <div class="project-icon">
+                            <i class="fas fa-school"></i>
+                        </div>
+                        <div class="project-links">
+                            <a href="school.mp4" target="_blank" class="project-link" aria-label="View Project">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                            <a href="https://github.com/Akshata-kamble/school-web-app.git" class="project-link" target="_blank" aria-label="View Code">
+                                <i class="fab fa-github"></i>
+                            </a>
                         </div>
                     </div>
-                    <div class="project-content">
-                        <h3>Quiz Application</h3>
-                        <p>Quiz Application with Leaderboard using Advanced Java (JDBC, Servlets) and MySQL, featuring user authentication, secure login, and real-time scoring.</p>
-                        <div class="project-tech">
-                            <span>Java</span>
-                            <span>MySQL</span>
-                        </div>
-                        <video width="300" controls>
-                            <source src="quiz app.mp4" type="video/mp4">
-                            Your browser does not support the video tag.
-                          </video>
-                          
-                          <br><br>
-                          
-                        <div class="project-links">
-                            <a href="quiz app.mp4" target="_blank" class="btn btn-small btn-view-demo">View Demo</a>
-                            <a href="https://github.com/Akshata-kamble/desktop-Application.git" class="btn btn-small btn-outline">GitHub</a>
+                    <div class="project-info">
+                        <h3 class="project-title">School Website</h3>
+                        <p class="project-description">A full-featured school application platform with program listings, application cart, and secure checkout.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">Bootstrap</span>
                         </div>
                     </div>
                 </div>
-                <div class="project-card">
+                
+                <!-- Project 2 -->
+                <div class="project-card" data-category="desktop">
                     <div class="project-image">
-                        <div class="project-placeholder">
-                            <i class="fas fa-laptop-code"></i>
+                        <div class="project-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="project-links">
+                            <a href="story app.mp4" target="_blank" class="project-link" aria-label="View Project">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                            <a href="https://github.com/Akshata-kamble/tkinter-story_book-application.git" class="project-link" target="_blank" aria-label="View Code">
+                                <i class="fab fa-github"></i>
+                            </a>
                         </div>
                     </div>
-                    <div class="project-content">
-                        <h3>A Book Application for Kids using Python Tkinter!</h3>
-                        <p>Interactive Book Application for Kids using Python Tkinter, featuring a colorful UI, storybooks with images, and a simple design for young readers.</p>
-                        <div class="project-tech">
-                            <span>Python</span>
-                            <span>Tkinter</span>
-                        </div>
-                            <video width="300" controls>
-                                <source src="story app.mp4" type="video/mp4">
-                                Your browser does not support the video tag.
-                              </video>
-
-                        <div class="project-links">
-                            <a href="story app.mp4" target="_blank" class="btn btn-small btn-view-demo">View Demo</a>
-                            <a href="https://github.com/Akshata-kamble/tkinter-story_book-application.git" class="btn btn-small btn-outline">GitHub</a>
+                    <div class="project-info">
+                        <h3 class="project-title">Story Book Application</h3>
+                        <p class="project-description">A desktop application for reading and managing story collections with an interactive interface built using Tkinter.</p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Tkinter</span>
                         </div>
                     </div>
                 </div>
-                <div class="project-card">
+                
+                <!-- Project 3 -->
+                <div class="project-card" data-category="web">
                     <div class="project-image">
-                        <div class="project-placeholder">
-                            <i class="fas fa-globe"></i>
+                        <div class="project-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="project-links">
+                            <a href="ai-story.mp4" target="_blank" class="project-link" aria-label="View Project">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                            <a href="https://github.com/Akshata-kamble/tkinter-story_book-application.git" class="project-link" target="_blank" aria-label="View Code">
+                                <i class="fab fa-github"></i>
+                            </a>
                         </div>
                     </div>
-                    <div class="project-content">
-                        <h3>School Web Application</h3>
-                        <p>A responsive and modern school website designed using HTML, CSS, JavaScript, and Bootstrap. This project includes sections like Home, About, Courses, Gallery, and Contact, making it ideal for showcasing school information in a professional and user-friendly format.</p>
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS3</span>
-                            <span>JavaScript</span>
-                        </div>
-                        <video width="300" controls>
-                            <source src="school.mp4" type="video/mp4">
-                            Your browser does not support the video tag.
-                          </video>
-                        <div class="project-links">
-                            <a href="school.mp4" target="_blank" class="btn btn-small btn-view-demo">View Demo</a>
-                            <a href="https://github.com/Akshata-kamble/school-web-app.git" class="btn btn-small btn-outline">GitHub</a>
+                    <div class="project-info">
+                        <h3 class="project-title">Story Generator Using AI</h3>
+                        <p class="project-description">An AI-powered story generator that creates unique and creative stories based on user prompts using Natural Language Processing.</p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">OpenAPI</span>
+                            <span class="tag">Flask</span>
                         </div>
                     </div>
                 </div>
+                
+                <!-- Project 4 -->
+                <div class="project-card" data-category="desktop">
+                    <div class="project-image">
+                        <div class="project-icon">
+                            <i class="fas fa-question-circle"></i>
+                        </div>
+                        <div class="project-links">
+                            <a href="quiz app.mp4" target="_blank" class="project-link" aria-label="View Project">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                            <a href="https://github.com/Akshata-kamble/desktop-Application.git" class="project-link" target="_blank" aria-label="View Code">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Quiz desktop-Application</h3>
+                        <p class="project-description">An interactive quiz application that tests users’ knowledge through multiple-choice questions with real-time scoring</p>
+                        <div class="project-tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">MySQL</span>
+                        </div>
+                    </div>
+                </div>
+                
+               
+                
+                
+               
             </div>
         </div>
     </section>
@@ -374,7 +527,7 @@
             <div class="contact-content">
                 <div class="contact-info">
                     <h3>Let's collaborate!</h3>
-                    <p>I’m open to internships, new opportunities, and exciting projects feel free to reach out!</p>
+                    <p>I'm open to internships, new opportunities, and exciting projects feel free to reach out!</p>
                     <div class="contact-details">
                         <div class="contact-item">
                             <i class="fas fa-envelope"></i>
@@ -389,10 +542,7 @@
                             <span>Pune,Maharashtra, India </span>
                         </div>
                     </div>
-                    <div class="social-links">
-                        <a href="https://github.com/Akshata-kamble" class="social-link"><i class="fab fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/akshata-kamble-625473340/" class="social-link"><i class="fab fa-linkedin"></i></a>
-                    </div>
+                    
                 </div>
                 <form class="contact-form">
                     <div class="form-group">
@@ -407,8 +557,15 @@
                     <div class="form-group">
                         <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
                     </div>
-                    <button type="submit" class="btn btn-primary custom-btn">Send Message</button>
+                    <button type="submit" class="btn-submit">
+                        Send Message
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
                 </form>
+                <div class="social-links">
+                        <a href="https://github.com/Akshata-kamble" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/akshata-kamble-625473340/" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    </div>
             </div>
         </div>
     </section>
@@ -419,7 +576,11 @@
             <p>&copy; 2025 Akshata Kamble. All rights reserved.</p>
         </div>
     </footer>
-
-    <script src="script.js"></script>
+    <!-- Project Videos JS -->
+    <script src="js/project-videos.js"></script>
+    <!-- Main JS -->
+    <script src="js/script.js"></script>
+    <script src="js/main.js"></script>
+    
 </body>
 </html>
