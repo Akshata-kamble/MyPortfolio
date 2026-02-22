@@ -1,586 +1,849 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Akshata Kamble | Software Engineering Student</title>
-    <meta name="description" content="Portfolio of Akshata Kamble, a Computer Science and Business Systems student with expertise in Java, Web Development, and Problem Solving">
-    <link rel="stylesheet" href="styles.css">
+    <meta name="description"
+        content="Portfolio of Akshata Kamble — Computer Science & Business Systems student skilled in Java, Web Development, and Problem Solving.">
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
 <body>
-    <!-- Navigation -->
-    <header class="header">
+
+    <!-- ===================== NAVBAR ===================== -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
         <div class="container">
-    <nav class="navbar">
-                <a href="#home" class="logo">
-                    <i class="fas fa-seedling"></i>
-                </a>
-                
-                <div class="nav-links">
-                    <a href="#about" class="nav-link">About</a>
-                    <a href="#projects" class="nav-link">Projects</a>
-                    <a href="#experience" class="nav-link">Experience</a>
-                    <a href="#contact" class="nav-link">Contact</a>
-            </div>
-                
-            <div class="nav-actions">
-                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light mode">
-                    <i class="fas fa-moon moon-icon"></i>
-                    <i class="fas fa-sun sun-icon"></i>
-                </button>
-                <button class="hamburger" aria-label="Menu">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </button>
-                </div>
-            </nav>
-        </div>
-    </header>
+            <a class="navbar-brand" href="#home">
+                <i class="fas fa-seedling me-2" style="color: var(--teal);"></i>Akshata<span class="brand-dot">.</span>
+            </a>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="container">
-            <div class="hero-grid">
-            <div class="hero-content">
-                    <h1 class="hero-title">Akshata Kamble</h1>
-                    <h2 class="hero-subtitle">Software Engineering Student</h2>
-                    <p class="hero-description">I am a B.Tech Computer Science and Business System student. I enjoy solving complex problems and building impactful solutions. My skills include Data Structures and Algorithms (Java), Web Development (HTML, CSS, MySQL), and I'm always eager to learn more.</p>
-                    <p class="hero-tagline">Transforming ideas into reality through code and creativity</p>
-                    <div class="hero-cta">
-        <a href="akshata resume updated.pdf"
-   class="resume-button"
-   target="_blank"
-   rel="noopener noreferrer"
-   aria-label="View Resume (opens in new tab)">
-   <span>View Resume</span>
-   <i class="fas fa-external-link-alt" aria-hidden="true"></i>
-</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-
-
-
-
-                        <a href="#contact" class="btn btn-outline">Contact Me</a>
-                    </div>
-            </div>
-            <div class="hero-image">
-                    <div class="image-container">
-                        <img src="img.jpg" alt="Akshata Kamble" class="profile-image">
-                    </div>
-                </div>
-            </div>
-            <!-- <div class="scroll-indicator">
-                <a href="#about" class="scroll-down" aria-label="Scroll down">
-                    <i class="fas fa-chevron-down"></i>
-                </a>
-        </div> -->
-        </div>
-    </section>
-
-    <!-- Who I Am Section -->
-    <!-- <section class="whoami-section">
-        <div class="container">
-            <div class="whoami-content">
-                <p>I'm Akshata Kamble from Pune — a passionate Computer Engineer who believes in living dreams rather than just seeing them.</p>
-                <p>I'm driven by curiosity, creativity, and the desire to make technology meaningful.</p>
-                <p>I love exploring new ideas, writing clean code, and continuously learning to grow into a skilled and impactful engineer.</p>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-lg-2">
+                        <a class="nav-link btn-nav-hire" href="akshata resume.pdf" target="_blank">
+                            <i class="fas fa-download me-1"></i> Resume
+                        </a>
+                    </li>
+                </ul>
             </div>
         </div>
-    </section> -->
+    </nav>
 
-    <!-- About Section -->
-    <section id="about" class="section about">
+    <!-- ===================== HERO ===================== -->
+    <section id="home" class="hero-section">
         <div class="container">
-            <div class="section-header">
-            <h2 class="section-title">About Me</h2>
-                <p class="section-subtitle">Get to know me better</p>
-            </div>
-            
-            <div class="about-grid">
-            <div class="about-content">
-                    <h3>Who am I?</h3>
-                    <p>I'm a passionate Computer Science student with a strong foundation in software development and problem-solving. I love turning ideas into reality through code and am always eager to learn new technologies and methodologies.</p>
-                    
-                    <div class="about-details">
-                        <div class="detail-item">
-                            <h4>Name:</h4>
-                            <p>Akshata Kamble</p>
+            <div class="row align-items-center g-5">
+
+                <!-- Text -->
+                <div class="col-lg-6 order-2 order-lg-1">
+                    <div class="hero-tag"><i class="fas fa-graduation-cap"></i> B.Tech CSBS Student</div>
+                    <h1 class="mb-3">
+                        Hi, I'm<br>
+                        <span class="hero-name">Akshata<br>Kamble</span>
+                    </h1>
+                    <p class="lead text-muted mb-4" style="max-width: 500px;">
+                        A Computer Science student from Pune who loves building impactful software, solving tough
+                        problems, and growing every single day.
+                    </p>
+
+                    <div class="d-flex flex-wrap gap-3 mb-4">
+                        <a href="#contact" class="btn btn-teal">
+                            <i class="fas fa-paper-plane me-2"></i>Hire Me
+                        </a>
+                        <a href="akshata resume.pdf" target="_blank" class="btn btn-outline-teal">
+
+                            <i class="fas fa-external-link-alt me-2"></i>View Resume
+                        </a>
+                    </div>
+
+                    <!-- Mini stats -->
+                    <div class="d-flex flex-wrap gap-4 mb-4 pb-4 border-bottom">
+                        <div>
+                            <div class="fw-bold text-navy"
+                                style="font-size:1.7rem; font-family:var(--font-head); line-height:1;">3+</div>
+                            <div class="text-muted mt-1" style="font-size:.82rem;">Projects Built</div>
                         </div>
-                        <div class="detail-item">
-                            <h4>Email:</h4>
-                            <p>akshatakamble102004@gmail.com</p>
+                        <div class="border-start ps-4">
+                            <div class="fw-bold text-navy"
+                                style="font-size:1.7rem; font-family:var(--font-head); line-height:1;">2+</div>
+                            <div class="text-muted mt-1" style="font-size:.82rem;">Yrs Experience</div>
                         </div>
-                        <div class="detail-item">
-                            <h4>From:</h4>
-                            <p>Pune, India</p>
-                        </div>
-                        <div class="detail-item">
-                            <h4>Availability:</h4>
-                            <p>Open to Opportunities</p>
+                        <div class="border-start ps-4">
+                            <div class="fw-bold text-navy"
+                                style="font-size:1.7rem; font-family:var(--font-head); line-height:1;">5+</div>
+                            <div class="text-muted mt-1" style="font-size:.82rem;">Certifications</div>
                         </div>
                     </div>
-                    
-                    <div class="social-links">
-                        <a href="https://github.com/Akshata-kamble" target="_blank" rel="noopener" aria-label="GitHub">
+
+                    <div class="d-flex gap-3">
+                        <a href="https://github.com/Akshata-kamble" target="_blank" class="social-icon"
+                            aria-label="GitHub">
                             <i class="fab fa-github"></i>
                         </a>
-                        <a href="https://www.linkedin.com/in/akshata-kamble-625473340/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                        <a href="https://www.linkedin.com/in/akshata-kamble-625473340/" target="_blank"
+                            class="social-icon" aria-label="LinkedIn">
                             <i class="fab fa-linkedin-in"></i>
                         </a>
-                       
                     </div>
                 </div>
-                
-                <div class="education">
-                    <h3>Education</h3>
-                    <div class="timeline">
-                        <div class="timeline-item">
-                            <div class="timeline-content">
-                                <span class="timeline-date">2024 - 2027</span>
-                                <h4>B.Tech in Computer Science and Business Systems</h4>
-                                <p>JSPM Rajarshi Shahu College Of Engineering, Tathawade, Pune</p>
-                                <span class="badge">Pursuing</span>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-content">
-                                <span class="timeline-date">2021 - 2024</span>
-                                <h4>Diploma in Computer Engineering</h4>
-                                <p>Marathwada Mitra Mandal's Polytechnic, Thergaon, Pune</p>
-                                <span class="badge">81.26%</span>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-content">
-                                <span class="timeline-date">2021</span>
-                                <h4>SSC (10th Standard)</h4>
-                                <p>Baburaoji Gholap Vidyalaya, Sangvi, Pune</p>
-                                <span class="badge">86.00%</span>
-                            </div>
+
+                <!-- Image -->
+                <div class="col-lg-6 order-1 order-lg-2 d-flex justify-content-center align-items-center py-4">
+                    <div class="hero-img-outer">
+                        <img src="img.jpg" alt="Akshata Kamble" class="hero-img">
+                        <div class="hero-badge">
+                            <span class="dot"></span> Open to Work
                         </div>
                     </div>
                 </div>
-            </div>
-            
-            <div class="goals">
-                <div class="goals-grid">
-                    <div class="goals-card">
-                        <h3>Short-Term Goals</h3>
-                        <ul>
-                            <li>Improve Data Structures & Algorithms using Java</li>
-                            <li>Build and deploy 3 full-stack projects</li>
-                            <li>Contribute to open-source projects</li>
-                        </ul>
-                    </div>
-                    <div class="goals-card">
-                        <h3>Long-Term Goals</h3>
-                        <ul>
-                            <li>Become a skilled software engineer</li>
-                            <li>Contribute to impactful solutions</li>
-                            <li>Explore AI and Cloud technologies</li>
-                        </ul>
-                    </div>
-                </div>
+
             </div>
         </div>
     </section>
 
-    <!-- Certifications Section -->
-    <section id="certifications" class="certifications">
+    <!-- ===================== ABOUT ===================== -->
+    <section id="about" class="section-pad about-section">
         <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Certifications</h2>
-                <p class="section-subtitle">My professional certifications</p>
+
+            <div class="text-center mb-5">
+                <div class="section-label">Who Am I</div>
+                <h2 class="section-heading">About Me</h2>
+                <div style="height: 2rem;"></div>
+                <p class="text-muted mx-auto" style="max-width:580px;">A passionate developer who turns ideas into
+                    elegant, impactful digital experiences — one line of code at a time.</p>
             </div>
 
-            <div class="cert-grid">
-                <div class="cert-item">
-                    <div class="cert-content">
-                        <div class="cert-icon">
-                            <i class="fas fa-cloud"></i>
+            <div class="row g-5 align-items-start">
+
+                <!-- Left — personal info + bio -->
+                <div class="col-lg-5">
+                    <!-- Bio card -->
+                    <div class="about-bio-card mb-4">
+                        <div class="about-bio-header">
+                            <div class="about-avatar-ring">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div>
+                                <h4 class="mb-0 text-white">Akshata Kamble</h4>
+                                <span class="about-bio-tag">B.Tech CSBS Student</span>
+                            </div>
                         </div>
-                        <h3 class="cert-name">Google Cloud Computing Foundations</h3>
-                        <p class="cert-issuer">Issued by Google Cloud</p>
-                        <div class="cert-meta">
-                            <span class="cert-date"><i class="far fa-calendar-alt"></i> Jun 2025</span>
-                            <a href="google.pdf" target="_blank" class="cert-action" download>
-                                <i class="fas fa-eye"></i> View Certificate
-                            </a>
+                        <p class="mb-0" style="color:rgba(255,255,255,.82); font-size:.97rem; line-height:1.8;">
+                            I'm a B.Tech student specialising in <strong style="color:var(--teal);">Computer Science
+                                &amp; Business Systems</strong> at JSPM RSCOE, Pune.
+                            I love exploring new technologies, writing clean efficient code, and continuously growing as
+                            an engineer.
+                        </p>
+                    </div>
+
+                    <!-- Info grid -->
+                    <div class="row g-3 mb-4">
+                        <div class="col-6">
+                            <div class="about-info-box">
+                                <div class="about-info-icon"><i class="fas fa-user"></i></div>
+                                <div>
+                                    <div class="about-info-label">Full Name</div>
+                                    <div class="about-info-value">Akshata Babasaheb Kamble</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="about-info-box">
+                                <div class="about-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                                <div>
+                                    <div class="about-info-label">Location</div>
+                                    <div class="about-info-value">Pune, India</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="about-info-box">
+                                <div class="about-info-icon"><i class="fas fa-envelope"></i></div>
+                                <div>
+                                    <div class="about-info-label">Email</div>
+                                    <div class="about-info-value text-break" style="font-size:.9rem;">
+                                        akshatakamble102004@gmail.com</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="about-info-box about-info-box--available">
+                                <div class="about-info-icon about-info-icon--green"><i class="fas fa-circle-check"></i>
+                                </div>
+                                <div>
+                                    <div class="about-info-label">Status</div>
+                                    <div class="about-info-value" style="color:#16a34a;">Open to Opportunities</div>
+                                </div>
+                            </div>
                         </div>
                     </div>
-                    
-                </div>
 
-                <div class="cert-item">
-                    <div class="cert-content">
-                        <div class="cert-icon">
-                            <i class="fab fa-java"></i>
+                    <!-- Goals -->
+                    <div class="about-goals-card">
+                        <h5 class="text-navy mb-3 d-flex align-items-center gap-2"><i
+                                class="fas fa-bullseye text-teal"></i> Goals</h5>
+                        <div class="about-goal-row">
+                            <span class="about-goal-badge about-goal-badge--short">Short-term</span>
+                            <ul class="about-goal-list">
+                                <li>Sharpen DSA skills in Java</li>
+                                <li>Build &amp; deploy 3 full-stack projects</li>
+                                <li>Contribute to open-source</li>
+                            </ul>
                         </div>
-                        <h3 class="cert-name">Java Programming</h3>
-                        <p class="cert-issuer">Issued by HAckerRank</p>
-                        <div class="cert-meta">
-                            <span class="cert-date"><i class="far fa-calendar-alt"></i> Dec 2022</span>
-                            <a href="java.pdf" target="_blank" class="cert-action" download>
-                                <i class="fas fa-eye"></i> View Certificate
-                            </a>
-                        </div>
-                    </div>
-                   
-                </div>
-
-                <div class="cert-item">
-                    <div class="cert-content">
-                        <div class="cert-icon">
-                            <i class="fas fa-database"></i>
-                        </div>
-                        <h3 class="cert-name">Database Management</h3>
-                        <p class="cert-issuer">Issued by Great learning Academy</p>
-                        <div class="cert-meta">
-                            <span class="cert-date"><i class="far fa-calendar-alt"></i> Feb 2023</span>
-                            <a href="dbms.pdf" target="_blank" class="cert-action" download>
-                                <i class="fas fa-eye"></i> View Certificate
-                            </a>
-                        </div>
-                    </div>
-                   
-                </div>
-
-                <div class="cert-item">
-                    <div class="cert-content">
-                        <div class="cert-icon">
-                            <i class="fas fa-robot"></i>
-                        </div>
-                        <h3 class="cert-name">Introduction to AI</h3>
-                        <p class="cert-issuer">Issued by Microsoft</p>
-                        <div class="cert-meta">
-                            <span class="cert-date"><i class="far fa-calendar-alt"></i> Aug 2025</span>
-                            <a href=ai.pdf" target="_blank" class="cert-action" download>
-                                <i class="fas fa-eye"></i> View Certificate
-                            </a>
-                        </div>
-                    </div>
-                   
-                </div>
-
-                <div class="cert-item">
-                    <div class="cert-content">
-                        <div class="cert-icon">
-                            <i class="fab fa-python"></i>
-                        </div>
-                        <h3 class="cert-name">Python</h3>
-                        <p class="cert-issuer">Issued by Great Learning Academy</p>
-                        <div class="cert-meta">
-                            <span class="cert-date"><i class="far fa-calendar-alt"></i> Feb 2024</span>
-                            <a href="python.jpg" target="_blank" class="cert-action" download>
-                                <i class="fas fa-eye"></i> View Certificate
-                            </a>
-                        </div>
-                    </div>
-                    
-                </div>
-                </div>
-                
-        </div>
-    </section>
-
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <h2 class="section-title">Skills & Technologies</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3>Frontend</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">
-                            <i class="fab fa-html5"></i>
-                            <span>HTML5</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-css3-alt"></i>
-                            <span>CSS3</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-js-square"></i>
-                            <span>JavaScript</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-react"></i>
-                            <span>React</span>
+                        <div class="about-goal-row">
+                            <span class="about-goal-badge about-goal-badge--long">Long-term</span>
+                            <ul class="about-goal-list mb-0">
+                                <li>Become a skilled software engineer</li>
+                                <li>Explore AI &amp; Cloud technologies</li>
+                            </ul>
                         </div>
                     </div>
                 </div>
 
-                <div class="skill-category">
-                    <h3>Programming Languages</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">
-                            <i class="fab fa-python"></i>
-                            <span>Python</span>
+                <!-- Right — Education timeline -->
+                <div class="col-lg-7">
+                    <h3 class="mb-4 d-flex align-items-center gap-2">
+                        <span class="edu-heading-icon"><i class="fas fa-graduation-cap"></i></span>
+                        Education
+                    </h3>
+                    <div class="edu-timeline">
+
+                        <div class="edu-card">
+                            <div class="edu-card-accent edu-card-accent--pursuing"></div>
+                            <div class="edu-card-body">
+                                <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
+                                    <span class="edu-year"><i class="far fa-calendar-alt me-1"></i>2024 — 2027</span>
+                                    <span class="edu-status edu-status--pursuing">🎓 Pursuing</span>
+                                </div>
+                                <h5 class="text-navy mb-1">B.Tech — Computer Science &amp; Business Systems</h5>
+                                <p class="text-muted mb-0 d-flex align-items-center gap-1" style="font-size:.93rem;">
+                                    <i class="fas fa-building" style="font-size:.78rem; color:var(--teal);"></i>
+                                    JSPM Rajarshi Shahu College of Engineering, Pune
+                                </p>
+                            </div>
                         </div>
-                        <div class="skill-item">
-                            <i class="fab fa-java"></i>
-                            <span>Java</span>
+
+                        <div class="edu-connector"><i class="fas fa-chevron-down"></i></div>
+
+                        <div class="edu-card">
+                            <div class="edu-card-accent edu-card-accent--done"></div>
+                            <div class="edu-card-body">
+                                <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
+                                    <span class="edu-year"><i class="far fa-calendar-alt me-1"></i>2021 — 2024</span>
+                                    <span class="edu-status edu-status--done">✅ 81.26%</span>
+                                </div>
+                                <h5 class="text-navy mb-1">Diploma — Computer Engineering</h5>
+                                <p class="text-muted mb-0 d-flex align-items-center gap-1" style="font-size:.93rem;">
+                                    <i class="fas fa-building" style="font-size:.78rem; color:var(--teal);"></i>
+                                    Marathwada Mitra Mandal's Polytechnic, Thergaon, Pune
+                                </p>
+                            </div>
                         </div>
+
+                        <div class="edu-connector"><i class="fas fa-chevron-down"></i></div>
+
+                        <div class="edu-card">
+                            <div class="edu-card-accent edu-card-accent--done"></div>
+                            <div class="edu-card-body">
+                                <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
+                                    <span class="edu-year"><i class="far fa-calendar-alt me-1"></i>2021</span>
+                                    <span class="edu-status edu-status--done">✅ 86.00%</span>
+                                </div>
+                                <h5 class="text-navy mb-1">SSC — 10th Standard</h5>
+                                <p class="text-muted mb-0 d-flex align-items-center gap-1" style="font-size:.93rem;">
+                                    <i class="fas fa-building" style="font-size:.78rem; color:var(--teal);"></i>
+                                    Baburaoji Gholap Vidyalaya, Sangvi, Pune
+                                </p>
+                            </div>
+                        </div>
+
                     </div>
                 </div>
-                <div class="skill-category">
-                    <h3>Backend</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">
-                            <i class="fas fa-database"></i>
-                            <span>MySQL</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-leaf"></i>
-                            <span>MongoDB</span>
-                        </div>
-                        
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Tools & Technologies</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">
-                            <i class="fas fa-code"></i>
-                            <span>VS Code </span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-code"></i>
-                            <span>PyCharm</span>
-                        </div>
-                    </div>
-                </div>
+
             </div>
         </div>
     </section>
 
-    <!-- Projects Section -->
-    <!-- Projects Section -->
-    <section id="projects" class="section projects">
+    <!-- ===================== SKILLS ===================== -->
+    <section id="skills" class="section-pad skills-section">
         <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">My Projects</h2>
-                <p class="section-subtitle">Some of my recent work</p>
+
+            <div class="text-center mb-5">
+                <div class="section-label">Technical Expertise</div>
+                <h2 class="section-heading">Skills &amp; Technologies</h2>
+                <div style="height: 1.8rem;"></div>
+                <p class="text-muted mx-auto" style="max-width:580px;">A snapshot of the technologies I work with
+                    regularly — from front-end interfaces to databases and tooling.</p>
             </div>
-            
-            <div class="projects-filter">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="web">Web Apps</button>
-                <button class="filter-btn" data-filter="desktop">Desktop Apps</button>
-            </div>
-            
-            <div class="projects-grid">
-                <!-- Project 1 -->
-                <div class="project-card" data-category="web">
-                    <div class="project-image">
-                        <div class="project-icon">
-                            <i class="fas fa-school"></i>
+
+            <div class="row g-4">
+
+                <!-- Frontend -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="skill-cat-card skill-cat-card--frontend">
+                        <div class="skill-cat-header">
+                            <div class="skill-cat-icon"><i class="fas fa-laptop-code"></i></div>
+                            <h5 class="mb-0">Frontend</h5>
                         </div>
-                        <div class="project-links">
-                            <a href="school.mp4" target="_blank" class="project-link" aria-label="View Project">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            <a href="https://github.com/Akshata-kamble/school-web-app.git" class="project-link" target="_blank" aria-label="View Code">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3 class="project-title">School Website</h3>
-                        <p class="project-description">A full-featured school application platform with program listings, application cart, and secure checkout.</p>
-                        <div class="project-tags">
-                            <span class="tag">HTML</span>
-                            <span class="tag">CSS</span>
-                            <span class="tag">Bootstrap</span>
+                        <div class="skill-tags">
+                            <span class="stag"><i class="fab fa-html5"></i> HTML5</span>
+                            <span class="stag"><i class="fab fa-css3-alt"></i> CSS3</span>
+                            <span class="stag"><i class="fab fa-js-square"></i> JavaScript</span>
+                            <span class="stag"><i class="fab fa-react"></i> React</span>
+                            <span class="stag"><i class="fab fa-bootstrap"></i> Bootstrap</span>
                         </div>
                     </div>
                 </div>
-                
+
+                <!-- Backend & DB -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="skill-cat-card skill-cat-card--backend">
+                        <div class="skill-cat-header">
+                            <div class="skill-cat-icon"><i class="fas fa-server"></i></div>
+                            <h5 class="mb-0">Backend &amp; DB</h5>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="stag"><i class="fas fa-database"></i> MySQL</span>
+                            <span class="stag"><i class="fas fa-project-diagram"></i> Drizzle ORM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Languages -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="skill-cat-card skill-cat-card--languages">
+                        <div class="skill-cat-header">
+                            <div class="skill-cat-icon"><i class="fas fa-code"></i></div>
+                            <h5 class="mb-0">Languages</h5>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="stag"><i class="fab fa-java"></i> Java</span>
+                            <span class="stag"><i class="fab fa-python"></i> Python</span>
+                        </div>
+                        <!-- Proficiency mini bars -->
+                        <div class="skill-prof mt-3">
+                            <div class="skill-prof-row">
+                                <span>Java</span>
+                                <div class="skill-bar">
+                                    <div class="skill-bar-fill" style="width:85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-prof-row">
+                                <span>Python</span>
+                                <div class="skill-bar">
+                                    <div class="skill-bar-fill" style="width:75%"></div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="skill-cat-card skill-cat-card--tools">
+                        <div class="skill-cat-header">
+                            <div class="skill-cat-icon"><i class="fas fa-tools"></i></div>
+                            <h5 class="mb-0">Tools</h5>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="stag"><i class="fas fa-code"></i> VS Code</span>
+                            <span class="stag"><i class="fas fa-terminal"></i> PyCharm</span>
+                            <span class="stag"><i class="fab fa-git-alt"></i> Git &amp; GitHub</span>
+                            <span class="stag"><i class="fas fa-snake"></i> Anaconda</span>
+                            <span class="stag"><i class="fas fa-book-open"></i> Jupyter</span>
+                            <span class="stag"><i class="fab fa-google"></i> Google Colab</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section id="projects" class="section-pad bg-off-white">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <div class="section-label">My Work</div>
+                <h2 class="section-heading">Featured Projects</h2>
+                <div style="height: 1.8rem;"></div>
+                <p class="text-muted mx-auto" style="max-width:560px;">A curated selection of projects built during my
+                    academic journey — spanning web apps and desktop applications.</p>
+            </div>
+
+            <div class="row g-4">
+
+
+
                 <!-- Project 2 -->
-                <div class="project-card" data-category="desktop">
-                    <div class="project-image">
-                        <div class="project-icon">
-                            <i class="fas fa-book"></i>
-                        </div>
-                        <div class="project-links">
-                            <a href="story app.mp4" target="_blank" class="project-link" aria-label="View Project">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            <a href="https://github.com/Akshata-kamble/tkinter-story_book-application.git" class="project-link" target="_blank" aria-label="View Code">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3 class="project-title">Story Book Application</h3>
-                        <p class="project-description">A desktop application for reading and managing story collections with an interactive interface built using Tkinter.</p>
-                        <div class="project-tags">
-                            <span class="tag">Python</span>
-                            <span class="tag">Tkinter</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Project 3 -->
-                <div class="project-card" data-category="web">
-                    <div class="project-image">
-                        <div class="project-icon">
-                            <i class="fas fa-robot"></i>
-                        </div>
-                        <div class="project-links">
-                            <a href="ai-story.mp4" target="_blank" class="project-link" aria-label="View Project">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            <a href="https://github.com/Akshata-kamble/tkinter-story_book-application.git" class="project-link" target="_blank" aria-label="View Code">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3 class="project-title">Story Generator Using AI</h3>
-                        <p class="project-description">An AI-powered story generator that creates unique and creative stories based on user prompts using Natural Language Processing.</p>
-                        <div class="project-tags">
-                            <span class="tag">Python</span>
-                            <span class="tag">OpenAPI</span>
-                            <span class="tag">Flask</span>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card project-card shadow-sm h-100">
+                        <div class="card-body p-4 d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-4">
+                                <div class="project-icon-wrap"><i class="fas fa-book-open"></i></div>
+                                <div class="d-flex gap-3">
+                                    <a href="story app.mp4" target="_blank" class="project-link-icon"
+                                        aria-label="View Demo"><i class="fas fa-play-circle"></i></a>
+                                    <a href="https://github.com/Akshata-kamble/tkinter-story_book-application.git"
+                                        target="_blank" class="project-link-icon" aria-label="View Code"><i
+                                            class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                            <h4 class="text-navy mb-2">Story Book Application</h4>
+                            <p class="text-muted mb-4 flex-grow-1" style="font-size:.97rem;">A desktop application for
+                                reading and managing story collections built with Python Tkinter and an intuitive UI.
+                            </p>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="tag-pill">Python</span>
+                                <span class="tag-pill">Tkinter</span>
+                            </div>
                         </div>
                     </div>
                 </div>
-                
+
+
+
                 <!-- Project 4 -->
-                <div class="project-card" data-category="desktop">
-                    <div class="project-image">
-                        <div class="project-icon">
-                            <i class="fas fa-question-circle"></i>
-                        </div>
-                        <div class="project-links">
-                            <a href="quiz app.mp4" target="_blank" class="project-link" aria-label="View Project">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            <a href="https://github.com/Akshata-kamble/desktop-Application.git" class="project-link" target="_blank" aria-label="View Code">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3 class="project-title">Quiz desktop-Application</h3>
-                        <p class="project-description">An interactive quiz application that tests users’ knowledge through multiple-choice questions with real-time scoring</p>
-                        <div class="project-tags">
-                            <span class="tag">Java</span>
-                            <span class="tag">MySQL</span>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card project-card shadow-sm h-100">
+                        <div class="card-body p-4 d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-4">
+                                <div class="project-icon-wrap"><i class="fas fa-question-circle"></i></div>
+                                <div class="d-flex gap-3">
+                                    <a href="quiz app.mp4" target="_blank" class="project-link-icon"
+                                        aria-label="View Demo"><i class="fas fa-play-circle"></i></a>
+                                    <a href="https://github.com/Akshata-kamble/desktop-Application.git" target="_blank"
+                                        class="project-link-icon" aria-label="View Code"><i
+                                            class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                            <h4 class="text-navy mb-2">Quiz Desktop App</h4>
+                            <p class="text-muted mb-4 flex-grow-1" style="font-size:.97rem;">Interactive quiz
+                                application that tests users' knowledge via MCQs with real-time scoring and a Java GUI.
+                            </p>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="tag-pill">Java</span>
+                                <span class="tag-pill">MySQL</span>
+                                <span class="tag-pill">JavaFX</span>
+                            </div>
                         </div>
                     </div>
                 </div>
-                
-               
-                
-                
-               
-            </div>
-        </div>
-    </section>
-<!-- Experience Section -->
-<section id="experience" class="experience">
-    <div class="container">
-        <h2 class="section-title">Experience</h2>
-        <div class="experience-grid">
-            <div class="experience-card">
-                <div class="experience-header">
-                    <i class="fas fa-cloud"></i>
-                    <div>
-                        <h3>Cloud Computing Foundations Virtual Internship</h3>
-                        <p class="experience-meta">April 2025 – June 2025 • AICTE</p>
-                    </div>
-                </div>
-                <p class="experience-details">Gained foundational knowledge of Google Cloud Computing, exploring core services and deployment basics.</p>
-                <div class="experience-tags">
-                    <span>Google Cloud Computing</span>
-                </div>
-            </div>
-            <div class="experience-card">
-                <div class="experience-header">
-                    <i class="fas fa-laptop-code"></i>
-                    <div>
-                        <h3>Frontend Web Developer Intern</h3>
-                        <p class="experience-meta">July 2022 – August 2022 • Midbrains Technologies</p>
-                    </div>
-                </div>
-                <p class="experience-details">Developed responsive web applications using HTML, CSS, and JavaScript. Improved performance and accessibility.</p>
-                <div class="experience-tags">
-                    <span>HTML</span><span>CSS</span><span>JavaScript</span>
-                </div>
-            </div>
-           
-        </div>
-    </div>
-</section>
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <h3>Let's collaborate!</h3>
-                    <p>I'm open to internships, new opportunities, and exciting projects feel free to reach out!</p>
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <span>akshatakamble102004@gmail.com</span>
+
+                <!-- Project 5 — Industry Sponsored (Featured) -->
+                <div class="col-md-6 col-lg-8">
+                    <div class="card project-card shadow-sm h-100" style="border-top: 4px solid var(--teal);">
+                        <div class="card-body p-4 d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div class="d-flex align-items-center gap-3">
+                                    <div class="project-icon-wrap"><i class="fas fa-paint-brush"></i></div>
+                                    <span class="badge fw-semibold px-3 py-2"
+                                        style="background:rgba(10,191,188,.15); color:var(--teal-dark); font-size:.78rem; border-radius:50px;">🏆
+                                        Industry Sponsored</span>
+                                </div>
+                                <div class="d-flex gap-3 align-items-center">
+                                    <span class="badge fw-semibold px-2 py-1"
+                                        style="background:#dcfce7; color:#15803d; font-size:.75rem; border-radius:50px; border:1.5px solid #86efac;">
+                                        <span
+                                            style="display:inline-block; width:7px; height:7px; border-radius:50%; background:#22c55e; margin-right:4px; vertical-align:middle;"></span>Live
+                                    </span>
+                                    <a href="https://dmor.morex.cloud" target="_blank" class="project-link-icon"
+                                        aria-label="View Live Project" title="Open Live Project">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <h4 class="text-navy mb-2">Paint Operation Management System</h4>
+                            <p class="text-muted mb-3 flex-grow-1" style="font-size:.97rem;">A real-time, industry
+                                sponsored web application developed for <strong>DMor Paint</strong> to streamline and
+                                digitize their paint manufacturing operations. The system manages production batches,
+                                inventory tracking, raw material consumption, and operator workflows — replacing manual
+                                processes with a fully integrated digital dashboard.
+                            </p>
+                            <!-- Tech stack breakdown -->
+                            <div class="row g-2 mb-3">
+                                <div class="col-6 col-sm-3">
+                                    <div class="p-2 rounded text-center"
+                                        style="background:var(--off-white); border:1.5px solid var(--border);">
+                                        <div class="text-muted"
+                                            style="font-size:.7rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em;">
+                                            Frontend</div>
+                                        <div class="fw-bold text-navy mt-1" style="font-size:.85rem;">React.js (TS)
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-3">
+                                    <div class="p-2 rounded text-center"
+                                        style="background:var(--off-white); border:1.5px solid var(--border);">
+                                        <div class="text-muted"
+                                            style="font-size:.7rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em;">
+                                            Backend</div>
+                                        <div class="fw-bold text-navy mt-1" style="font-size:.85rem;">Node.js / Express
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-3">
+                                    <div class="p-2 rounded text-center"
+                                        style="background:var(--off-white); border:1.5px solid var(--border);">
+                                        <div class="text-muted"
+                                            style="font-size:.7rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em;">
+                                            Database</div>
+                                        <div class="fw-bold text-navy mt-1" style="font-size:.85rem;">PostgreSQL</div>
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-3">
+                                    <div class="p-2 rounded text-center"
+                                        style="background:var(--off-white); border:1.5px solid var(--border);">
+                                        <div class="text-muted"
+                                            style="font-size:.7rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em;">
+                                            ORM</div>
+                                        <div class="fw-bold text-navy mt-1" style="font-size:.85rem;">Drizzle ORM</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="tag-pill">React.js</span>
+                                <span class="tag-pill">TypeScript</span>
+                                <span class="tag-pill">Node.js</span>
+                                <span class="tag-pill">Express.js</span>
+                                <span class="tag-pill">PostgreSQL</span>
+                                <span class="tag-pill">Drizzle ORM</span>
+                            </div>
                         </div>
-                        <div class="contact-item">
-                            <i class="fas fa-phone"></i>
-                            <span>7385592127</span>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <span>Pune,Maharashtra, India </span>
-                        </div>
                     </div>
-                    
                 </div>
-                <form class="contact-form">
-                    <div class="form-group">
-                        <input type="text" id="name" name="name" placeholder="Your Name" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" id="email" name="email" placeholder="Your Email" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
-                    </div>
-                    <div class="form-group">
-                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
-                    </div>
-                    <button type="submit" class="btn-submit">
-                        Send Message
-                        <i class="fas fa-paper-plane"></i>
-                    </button>
-                </form>
-                <div class="social-links">
-                        <a href="https://github.com/Akshata-kamble" class="social-link"><i class="fab fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/akshata-kamble-625473340/" class="social-link"><i class="fab fa-linkedin"></i></a>
-                    </div>
+
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="footer">
+    <!-- ===================== EXPERIENCE & CERTS ===================== -->
+    <section id="experience" class="section-pad exp-section">
         <div class="container">
-            <p>&copy; 2025 Akshata Kamble. All rights reserved.</p>
+
+            <!-- Section header -->
+            <div class="text-center mb-5">
+                <div class="section-label">My Journey</div>
+                <h2 class="section-heading">Experience &amp; Certifications</h2>
+                <div style="height:1.8rem;"></div>
+                <p class="text-muted mx-auto" style="max-width:560px;">Hands-on experience in real-world projects and
+                    credentials that reflect my commitment to learning.</p>
+            </div>
+
+            <div class="row g-5">
+
+                <!-- Experience -->
+                <div class="col-lg-6">
+                    <div class="exp-section-title">
+                        <span class="exp-section-icon"><i class="fas fa-briefcase"></i></span>
+                        <h3 class="mb-0">Experience</h3>
+                    </div>
+
+                    <div class="exp-cards">
+
+                        <div class="exp-card exp-card--featured">
+                            <div class="exp-card-top">
+                                <div class="exp-card-logo exp-card-logo--dmor">
+                                    <i class="fas fa-paint-roller"></i>
+                                </div>
+                                <div class="flex-grow-1">
+                                    <h5 class="text-navy mb-0">Web Developer</h5>
+                                    <p class="exp-company">DMor Paint <span class="exp-dot">·</span> Industry Sponsored
+                                    </p>
+                                </div>
+                                <span class="exp-date"><i class="far fa-calendar-alt me-1"></i>Dec 2025 – Jan
+                                    2026</span>
+                            </div>
+                            <p class="exp-desc">Developed a real-time Paint Operation Management System for DMor Paint,
+                                digitizing manufacturing workflows, production tracking, and inventory management using
+                                a full-stack approach.</p>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="exp-tag">React.js</span>
+                                <span class="exp-tag">TypeScript</span>
+                                <span class="exp-tag">Node.js</span>
+                                <span class="exp-tag">PostgreSQL</span>
+                            </div>
+                        </div>
+
+                        <div class="exp-card">
+                            <div class="exp-card-top">
+                                <div class="exp-card-logo exp-card-logo--intern">
+                                    <i class="fas fa-globe"></i>
+                                </div>
+                                <div class="flex-grow-1">
+                                    <h5 class="text-navy mb-0">Frontend Web Developer Intern</h5>
+                                    <p class="exp-company">Midbrains Technologies <span class="exp-dot">·</span> Pune
+                                    </p>
+                                </div>
+                                <span class="exp-date"><i class="far fa-calendar-alt me-1"></i>Jul – Aug 2022</span>
+                            </div>
+                            <p class="exp-desc">Developed responsive web applications using HTML, CSS, and JavaScript;
+                                improved performance and accessibility standards across multiple client projects.</p>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="exp-tag">HTML</span>
+                                <span class="exp-tag">CSS</span>
+                                <span class="exp-tag">JavaScript</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Achievements -->
+                    <div class="exp-section-title mt-5">
+                        <span class="exp-section-icon exp-section-icon--gold"><i class="fas fa-trophy"></i></span>
+                        <h3 class="mb-0">Achievements</h3>
+                    </div>
+                    <div class="d-flex flex-column gap-3">
+                        <div class="achievement-card achievement-card--gold">
+                            <div class="achievement-emoji">🥈</div>
+                            <div>
+                                <h5 class="text-navy mb-1">Cold Case — Runner-Up</h5>
+                                <p class="text-muted mb-0" style="font-size:.93rem;">Runner-Up at the Intra College
+                                    Event, 2024</p>
+                            </div>
+                        </div>
+                        <div class="achievement-card achievement-card--teal">
+                            <div class="achievement-emoji">📰</div>
+                            <div>
+                                <h5 class="text-navy mb-1">Digital Team Member</h5>
+                                <p class="text-muted mb-0" style="font-size:.93rem;">College Magazine Digital Team —
+                                    content creation, 2024</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div class="col-lg-6">
+                    <div class="exp-section-title">
+                        <span class="exp-section-icon exp-section-icon--purple"><i
+                                class="fas fa-certificate"></i></span>
+                        <h3 class="mb-0">Certifications</h3>
+                    </div>
+
+                    <div class="d-flex flex-column gap-3">
+
+                        <div class="cert-card-v2">
+                            <div class="cert-v2-icon cert-v2-icon--cloud"><i class="fas fa-cloud"></i></div>
+                            <div class="flex-grow-1">
+                                <h6 class="text-navy mb-0">Google Cloud Computing Foundations</h6>
+                                <p class="cert-v2-meta"><i class="fas fa-building me-1"></i>Google Cloud &bull; Jun 2025
+                                </p>
+                            </div>
+                            <a href="google.pdf" target="_blank" class="cert-v2-btn"><i
+                                    class="fas fa-external-link-alt me-1"></i>View</a>
+                        </div>
+
+                        <div class="cert-card-v2">
+                            <div class="cert-v2-icon cert-v2-icon--java"><i class="fab fa-java"></i></div>
+                            <div class="flex-grow-1">
+                                <h6 class="text-navy mb-0">Java Programming</h6>
+                                <p class="cert-v2-meta"><i class="fas fa-building me-1"></i>HackerRank &bull; Dec 2022
+                                </p>
+                            </div>
+                            <a href="java.pdf" target="_blank" class="cert-v2-btn"><i
+                                    class="fas fa-external-link-alt me-1"></i>View</a>
+                        </div>
+
+                        <div class="cert-card-v2">
+                            <div class="cert-v2-icon cert-v2-icon--db"><i class="fas fa-database"></i></div>
+                            <div class="flex-grow-1">
+                                <h6 class="text-navy mb-0">Database Management</h6>
+                                <p class="cert-v2-meta"><i class="fas fa-building me-1"></i>Great Learning Academy
+                                    &bull; Feb 2023</p>
+                            </div>
+                            <a href="dbms.pdf" target="_blank" class="cert-v2-btn"><i
+                                    class="fas fa-external-link-alt me-1"></i>View</a>
+                        </div>
+
+                        <div class="cert-card-v2">
+                            <div class="cert-v2-icon cert-v2-icon--ai"><i class="fas fa-robot"></i></div>
+                            <div class="flex-grow-1">
+                                <h6 class="text-navy mb-0">Introduction to Artificial Intelligence</h6>
+                                <p class="cert-v2-meta"><i class="fas fa-building me-1"></i>Microsoft &bull; Aug 2025
+                                </p>
+                            </div>
+                            <a href="ai.pdf" target="_blank" class="cert-v2-btn"><i
+                                    class="fas fa-external-link-alt me-1"></i>View</a>
+                        </div>
+
+                        <div class="cert-card-v2">
+                            <div class="cert-v2-icon cert-v2-icon--nptel"><i class="fas fa-microphone-alt"></i></div>
+                            <div class="flex-grow-1">
+                                <h6 class="text-navy mb-0">Public Speaking</h6>
+                                <p class="cert-v2-meta"><i class="fas fa-building me-1"></i>NPTEL &bull; Oct 2025</p>
+                            </div>
+                            <a href="Public Speaking.pdf" target="_blank" class="cert-v2-btn"><i
+                                    class="fas fa-external-link-alt me-1"></i>View</a>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" class="section-pad bg-off-white">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <div class="section-label">Let's Connect</div>
+                <h2 class="section-heading">Get In Touch</h2>
+                <div style="height: 1.8rem;"></div>
+                <p class="text-muted mx-auto" style="max-width:560px;">I'm open to internships, new opportunities, and
+                    exciting collaborative projects. Feel free to reach out!</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-xl-10">
+                    <div class="card border-0 shadow-lg overflow-hidden" style="border-radius: 20px;">
+                        <div class="row g-0">
+
+                            <!-- Left panel -->
+                            <div
+                                class="col-md-5 contact-left text-white p-5 d-flex flex-column justify-content-between">
+                                <div>
+                                    <h3 class="text-white mb-2">Contact Info</h3>
+                                    <p class="mb-5" style="color:rgba(255,255,255,.6); font-size:1rem;">Drop me a
+                                        message and I'll get back to you within 24 hours.</p>
+
+                                    <div class="d-flex flex-column gap-4">
+                                        <div class="contact-info-item">
+                                            <div class="contact-info-icon"><i class="fas fa-phone"></i></div>
+                                            <div>
+                                                <div style="font-size:.82rem; color:rgba(255,255,255,.5);">Phone</div>
+                                                <div class="fw-semibold" style="font-size:1rem;">+91 73855 92127</div>
+                                            </div>
+                                        </div>
+                                        <div class="contact-info-item">
+                                            <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+                                            <div>
+                                                <div style="font-size:.82rem; color:rgba(255,255,255,.5);">Email</div>
+                                                <div class="fw-semibold text-break" style="font-size:.95rem;">
+                                                    akshatakamble102004@gmail.com</div>
+                                            </div>
+                                        </div>
+                                        <div class="contact-info-item">
+                                            <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                                            <div>
+                                                <div style="font-size:.82rem; color:rgba(255,255,255,.5);">Location
+                                                </div>
+                                                <div class="fw-semibold" style="font-size:1rem;">Pune, Maharashtra,
+                                                    India</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="d-flex gap-3 mt-5">
+                                    <a href="https://github.com/Akshata-kamble" target="_blank"
+                                        class="social-icon-light"><i class="fab fa-github"></i></a>
+                                    <a href="https://www.linkedin.com/in/akshata-kamble-625473340/" target="_blank"
+                                        class="social-icon-light"><i class="fab fa-linkedin-in"></i></a>
+                                </div>
+                            </div>
+
+                            <!-- Right panel — form -->
+                            <div class="col-md-7 p-5">
+                                <h4 class="text-navy mb-4">Send Me a Message</h4>
+                                <form id="contactForm">
+                                    <div class="row g-3 mb-3">
+                                        <div class="col-sm-6">
+                                            <label class="form-label">Your Name</label>
+                                            <input type="text" class="form-control" id="name" placeholder="Rahul Sharma"
+                                                required>
+                                        </div>
+                                        <div class="col-sm-6">
+                                            <label class="form-label">Your Email</label>
+                                            <input type="email" class="form-control" id="email"
+                                                placeholder="rahul@example.com" required>
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label">Subject</label>
+                                        <input type="text" class="form-control" id="subject"
+                                            placeholder="Project Inquiry / Internship" required>
+                                    </div>
+                                    <div class="mb-4">
+                                        <label class="form-label">Message</label>
+                                        <textarea class="form-control" id="message" rows="4"
+                                            placeholder="Hi Akshata, I'd love to discuss..." required></textarea>
+                                    </div>
+                                    <button type="submit" id="submitBtn" class="btn btn-teal w-100 py-3"
+                                        style="font-size:1.05rem;">
+                                        <i class="fas fa-paper-plane me-2"></i>Send Message
+                                    </button>
+                                </form>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="py-5">
+        <div class="container">
+            <div class="row align-items-center g-3">
+                <div class="col-md-4 text-center text-md-start">
+                    <span class="fw-bold text-white" style="font-family: var(--font-head); font-size:1.2rem;">
+                        <i class="fas fa-seedling me-2" style="color:var(--teal);"></i>Akshata<span
+                            style="color:var(--teal);">.</span>
+                    </span>
+                </div>
+                <div class="col-md-4 text-center">
+                    <p class="mb-0" style="color:rgba(255,255,255,.5); font-size:.9rem;">&copy; 2025 Akshata Kamble. All
+                        rights reserved.</p>
+                </div>
+                <div class="col-md-4 d-flex justify-content-center justify-content-md-end gap-3">
+                    <a href="https://github.com/Akshata-kamble" target="_blank" class="social-icon-light"><i
+                            class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/akshata-kamble-625473340/" target="_blank"
+                        class="social-icon-light"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
         </div>
     </footer>
-    <!-- Project Videos JS -->
-    <script src="js/project-videos.js"></script>
-    <!-- Main JS -->
-    <script src="js/script.js"></script>
-    <script src="js/main.js"></script>
-    
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
 </body>
+
 </html>
